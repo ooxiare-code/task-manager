@@ -58,7 +58,7 @@ Data is saved to `tasks-data.txt` in the working directory when you choose `0` (
 - [User stories](docs/user-stories.md)
 
 ## Author
-YOUR NAME
+Bat-Erdene Odsuren
 
 ## License
 MIT, see [LICENSE](LICENSE).
