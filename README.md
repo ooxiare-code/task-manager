@@ -62,3 +62,4 @@ Bat-Erdene Odsuren
 
 ## License
 MIT, see [LICENSE](LICENSE).
+Built with Java 17 and Maven
